@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodieFanatix - Claire’s Food Blog</title>
+  <!-- Bootstrap CSS -->
+  <link 
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" 
+    rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .hero {
+      background: url('https://source.unsplash.com/1600x600/?food,restaurant') 
+                  center/cover no-repeat;
+      color: white;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+      padding: 6rem 2rem;
+      text-align: center;
+    }
+    .review-card img {
+      height: 250px;
+      object-fit: cover;
+    }
+    footer {
+      background: #343a40;
+      color: white;
+      padding: 2rem 0;
+    }
+    footer a {
+      color: #ffc107;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">FoodieFanatix</a>
+      <button class="navbar-toggler" type="button" 
+              data-bs-toggle="collapse" 
+              data-bs-target="#navbarNav" 
+              aria-controls="navbarNav" aria-expanded="false" 
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1 class="display-3 fw-bold">Welcome to FoodieFanatix</h1>
+    <p class="lead">Exploring the world, one bite at a time 🍴</p>
+    <a href="#reviews" class="btn btn-warning btn-lg">Read Reviews</a>
+  </section>
+
+  <!-- Reviews Grid -->
+  <section id="reviews" class="container py-5">
+    <h2 class="text-center mb-5">Latest Reviews</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card review-card shadow-sm">
+          <img src="images/premium_photo-1664472619078-9db415ebef44.jpeg" 
+               class="card-img-top" alt="Pasta">
+          <div class="card-body">
+            <h5 class="card-title">Trattoria Roma, Italy</h5>
+            <p class="card-text">The best carbonara I’ve ever tasted, creamy and authentic.</p>
+            <a href="#" class="btn btn-outline-dark btn-sm">Read More</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-md-4">
+        <div class="card review-card shadow-sm">
+          <img src="images/photo-1579871494447-9811cf80d66c.jpeg" 
+               class="card-img-top" alt="Sushi">
+          <div class="card-body">
+            <h5 class="card-title">Tokyo Sushi House, Japan</h5>
+            <p class="card-text">Fresh, delicate sushi that melts in your mouth.</p>
+            <a href="#" class="btn btn-outline-dark btn-sm">Read More</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-md-4">
+        <div class="card review-card shadow-sm">
+          <img src="images/61fad3b6-afa6-4da7-938a-96b2e74ec96f.avif" 
+               class="card-img-top" alt="Burger">
+          <div class="card-body">
+            <h5 class="card-title">NYC Burger Joint, USA</h5>
+            <p class="card-text">Juicy burgers stacked with flavor and personality.</p>
+            <a href="#" class="btn btn-outline-dark btn-sm">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="bg-light py-5">
+    <div class="container text-center">
+      <h2>About Claire</h2>
+      <p class="lead mt-3">I’m Claire, a passionate foodie traveling the globe in search of the most delicious and authentic dishes. Through FoodieFanatix, I share my food adventures, photos, and honest reviews to inspire fellow food lovers.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="container py-5">
+    <h2 class="text-center mb-4">Get in Touch</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <form>
+          <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-control" placeholder="Your name">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" placeholder="Your email">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" rows="4" placeholder="Write your message"></textarea>
+          </div>
+          <button type="submit" class="btn btn-dark">Send</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center">
+    <p class="mb-1">&copy; 2025 FoodieFanatix by Claire</p>
+    <p>
+      <a href="#">Instagram</a> | 
+      <a href="#">Facebook</a> | 
+      <a href="#">Twitter</a>
+    </p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
